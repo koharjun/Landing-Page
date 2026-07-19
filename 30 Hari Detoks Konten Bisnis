@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Hari Detoks Konten Bisnis - Mulai Cuan Sekarang</title>
+    <style>
+        :root {
+            --primary: #2563EB; /* Biru Profesional */
+            --accent: #F59E0B; /* Kuning/Emas untuk Highlight */
+            --danger: #DC2626; /* Merah untuk Urgensi */
+            --dark: #1F2937;
+            --light: #F3F4F6;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--white);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* HERO SECTION PREMIUM */
+        .hero-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+            border-bottom: 1px solid #e5e7eb;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 30px;
+        }
+
+        .ebook-cover {
+            width: 250px;
+            height: auto;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-radius: 8px;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .ebook-cover:hover {
+            transform: translateY(-5px);
+        }
+
+        .badge-bestseller {
+            background-color: var(--accent);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .rating {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+
+        .buyer-count {
+            font-size: 0.9rem;
+            color: #6B7280;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .sub-headline {
+            font-size: 1.2rem;
+            color: #4B5563;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+            box-shadow: 0 4px 6px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: #eff6ff;
+        }
+
+        /* TIMER */
+        .timer-box {
+            text-align: center;
+            padding: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--danger);
+            background-color: #FEF2F2;
+            border: 1px solid #FECACA;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        /* CONTENT STYLES */
+        .pain-point {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .pain-point p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .transition-text {
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-align: center;
+            color: var(--primary);
+            margin: 40px 0;
+            position: relative;
+        }
+
+        .transition-text::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent);
+            margin: 10px auto 0;
+        }
+
+        .product-intro {
+            background-color: #F0F9FF;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary);
+            margin-bottom: 30px;
+        }
+
+        .bullet-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .bullet-list li {
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: start;
+        }
+
+        .check-icon {
+            color: #10B981;
+            margin-right: 10px;
+            font-weight: bold;
+            min-width: 20px;
+        }
+
+        .transformation {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #374151;
+            background-color: #ECFDF5;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 1px dashed #10B981;
+        }
+
+        .faq-section {
+            margin-top: 50px;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 20px;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .price-tag {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .bonus-section {
+            background-color: #FFFBEB;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border: 1px solid #FCD34D;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .container { padding: 10px; }
+            .btn { width: 100%; box-sizing: border-box; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HERO SECTION PREMIUM -->
+    <div class="hero-section">
+        <div class="badge-bestseller">🏆 Best Seller 2026</div>
+        
+        <!-- Placeholder untuk Cover Ebook -->
+        <img src="https://placehold.co/400x600/2563EB/FFFFFF?text=Cover+Ebook+30+Hari" alt="Cover Ebook 30 Hari Detoks Konten Bisnis" class="ebook-cover">
+        
+        <div class="rating">⭐⭐⭐⭐⭐ (4.9/5)</div>
+        <div class="buyer-count">🔥 1.500+ Pembaca Sudah Memulai Perubahan</div>
+
+        <h1>Berhenti Nonton, Mulai Dapat Penghasilan Online Pertamamu</h1>
+        <p class="sub-headline">Panduan praktis 30 hari untuk mengubah kamu dari "penonton pasif" menjadi "produsen aktif" yang cuan.</p>
+
+        <div id="timer" class="timer-box">
+            Waktu Tersisa: <span id="time">05:00</span>
+        </div>
+
+        <a href="https://lynk.id/koharjun/3pr8pwm4r5lz" class="btn btn-primary">🔥 Beli Sekarang - Rp69.000</a>
+        <a href="#isi-ebook" class="btn btn-secondary">📖 Lihat Isi Ebook</a>
+    </div>
+
+    <!-- PAIN POINT MENDALAM -->
+    <div class="pain-point">
+        <p>Jujur aja deh, berapa jam hari ini yang udah kamu habiskan buat scroll feed, nonton tutorial bisnis, atau baca thread Twitter soal "cara cepat kaya"? Rasanya produktif banget kan? Otak kita dipenuhi informasi, dopamin naik sesaat, tapi coba cek rekening bankmu... masih segitu-gitu aja.</p>
+
+        <p>Kita sering ngeluh, <strong>"Kalau bulan depan begini lagi, kapan aku mulai menghasilkan?"</strong> Tapi besoknya, kita balik lagi ke pola lama. Nonton video baru, beli course baru, download ebook gratisan baru. Kita jadi pecandu konten yang mengoleksi ilmu tapi nol aksi. Kita takut gagal, jadi kita berlindung di balik alasan "belum siap".</p>
+
+        <p>Padahal, masalahnya bukan kamu malas. Bukan juga kamu kurang pintar. Masalahnya cuma satu: <strong>kamu kebanyakan konsumsi, sedikit sekali produksi.</strong> Kamu terjebak di zona nyaman sebagai penonton, sementara uang itu hanya mengalir ke mereka yang berani tampil dan mengambil tindakan.</p>
+    </div>
+
+    <!-- TRANSISI -->
+    <div class="transition-text">
+        Sebelum kamu nyalahin diri sendiri...
+    </div>
+
+    <!-- INTRODUKSI PRODUK -->
+    <div class="product-intro" id="isi-ebook">
+        <p>Aku ngerti rasanya. Dulu aku juga sama. Sampai akhirnya aku sadar bahwa aku butuh "detoks". Bukan detoks makanan, tapi detoks dari kebiasaan konsumtif digital. Aku membuat panduan ini bukan untuk menggurui, tapi untuk menemani kamu keluar dari jebakan itu.</p>
+        
+        <p><strong>"30 Hari Detoks Konten Bisnis"</strong> adalah peta jalan sederhana. Tanpa teori ribet, tanpa janji manis instan. Ini adalah sistem langkah-demi-langkah yang memaksa kamu untuk berhenti menonton dan mulai melakukan hal kecil yang menghasilkan uang.</p>
+    </div>
+
+    <!-- BULLET ISI PRODUK -->
+    <h3 style="text-align: center; margin-bottom: 20px;">Apa yang bakal kamu dapetin?</h3>
+    <ul class="bullet-list">
+        <li><span class="check-icon">✅</span> <strong>Bab 1:</strong> "Masalahku ternyata bukan malas." (Memahami akar procrastination)</li>
+        <li><span class="check-icon">✅</span> <strong>Bab 2:</strong> "Aku siap berhenti jadi pecandu konten." (Strategi detox digital)</li>
+        <li><span class="check-icon">✅</span> <strong>Bab 3:</strong> "Target kecil ternyata lebih masuk akal." (Menetapkan goal Rp1 Juta pertama)</li>
+        <li><span class="check-icon">✅</span> <strong>Bab 4:</strong> "Aku akhirnya mulai bergerak setiap hari." (Membangun momentum aksi)</li>
+        <li><span class="check-icon">✅</span> <strong>Bab 5:</strong> "Sekarang aku tahu cara menghadapi hambatan." (Mengatasi rasa takut & penolakan)</li>
+        <li><span class="check-icon">✅</span> <strong>Bab 6:</strong> "Aku ingin menjaga kebiasaan ini." (Konsistensi jangka panjang)</li>
+        <li><span class="check-icon">✅</span> <strong>Bab 7:</strong> "Aku sudah bukan penonton lagi." (Transformasi identitas total)</li>
+    </ul>
+
+    <!-- BONUS -->
+    <div class="bonus-section">
+        <h4 style="margin-top: 0; color: #B45309;">🎁 Bonus Spesial Hari Ini:</h4>
+        <ul style="padding-left: 20px; margin-bottom: 0;">
+            <li><strong>Tes "Seberapa Parah Kamu Kecanduan Belajar?"</strong> (20 pertanyaan diagnostik)</li>
+            <li><strong>Kontrak Detoks Konten 30 Hari</strong> (Untuk ditandatangani sebagai komitmen pribadi)</li>
+            <li><strong>Tracker Aksi Harian 30 Hari</strong> (Dengan kotak centang & ruang refleksi singkat)</li>
+        </ul>
+    </div>
+
+    <!-- BAYANGAN TRANSFORMASI -->
+    <div class="transformation">
+        <p>Kamu menutup ebook ini dengan perasaan lega dan jelas. Kamu bukan lagi orang yang bingung harus mulai dari mana. Kamu bangun pagi dengan daftar tindakan kecil yang sudah pasti. Kamu merasa bangga karena hari ini kamu menghasilkan sesuatu, sekecil apapun. Identitasmu berubah: dari penonton menjadi pemain.</p>
+    </div>
+
+    <!-- SOCIAL PROOF & HARGA -->
+    <div style="text-align: center; margin: 40px 0;">
+        <p style="font-size: 0.9rem; color: #6B7280;">Bergabung dengan 1.500+ pemula lainnya yang sudah berhenti scrolling dan mulai earning.</p>
+        <div class="price-tag">Rp69.000</div>
+        <p style="text-decoration: line-through; color: #9CA3AF; font-size: 1rem;">Harga Normal: Rp199.000</p>
+        
+        <div id="timer-bottom" class="timer-box" style="display:none;">
+             Promo Berakhir Dalam: <span id="time-bottom">05:00</span>
+        </div>
+
+        <a href="https://lynk.id/koharjun/3pr8pwm4r5lz" class="btn btn-primary" style="width: 100%; max-width: 400px;">🔥 AMBIL AKSES SEKARANG</a>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #6B7280;">🔒 Pembayaran Aman & Akses Langsung via Email</p>
+    </div>
+
+    <!-- FAQ SECTION -->
+    <div class="faq-section">
+        <h2 style="text-align: center; margin-bottom: 30px;">Pertanyaan Umum (FAQ)</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: Aku gaptek banget, apa ini cocok buatku?</div>
+            <div class="faq-answer">A: Sangat cocok! Ebook ini justru dirancang untuk pemula yang belum pernah dapat uang online. Kita nggak bahas coding atau setting server rumit. Kita bahas mindset dan aksi dasar yang bisa dilakukan siapa saja dengan HP.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: Apakah aku perlu modal besar?</div>
+            <div class="faq-answer">A: Nggak perlu. Strategi di Bab 3 dan 4 fokus pada "Zero Spending". Kamu akan belajar cara validasi ide dan dapat klien pertama tanpa keluar uang sepeserpun untuk iklan atau tools mahal.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: Kalau aku sibuk kerja kantoran, bisakah ikut?</div>
+            <div class="faq-answer">A: Bisa. Program 30 hari ini didesain untuk orang sibuk. Aksinya kecil-kecil tapi konsisten, cukup 30-60 menit sehari di luar jam kerja. Justru ini cara terbaik buat punya side income tanpa resign dulu.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: Garansinya bagaimana?</div>
+            <div class="faq-answer">A: Kami yakin dengan kualitas kontennya. Jika dalam 7 hari kamu merasa ebook ini tidak memberikan nilai baru bagimu, hubungi tim support kami untuk diskusi lebih lanjut.</div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; font-size: 0.8rem; color: #9CA3AF; border-top: 1px solid #e5e7eb;">
+        <p>&copy; 2026 Kohar Junaidi. All rights reserved.</p>
+        <p>Disclaimer: Hasil setiap individu berbeda-beda tergantung usaha dan konsistensi.</p>
+    </footer>
+
+</div>
+
+<script>
+    // Simple Countdown Timer Logic
+    function startTimer(duration, display1, display2) {
+        var timer = duration, minutes, seconds;
+        setInterval(function () {
+            minutes = parseInt(timer / 60, 10);
+            seconds = parseInt(timer % 60, 10);
+
+            minutes = minutes < 10 ? "0" + minutes : minutes;
+            seconds = seconds < 10 ? "0" + seconds : seconds;
+
+            if(display1) display1.textContent = minutes + ":" + seconds;
+            if(display2) display2.textContent = minutes + ":" + seconds;
+
+            if (--timer < 0) {
+                timer = duration; // Reset or stop
+            }
+        }, 1000);
+    }
+
+    window.onload = function () {
+        var fiveMinutes = 60 * 5,
+            display1 = document.querySelector('#time'),
+            display2 = document.querySelector('#time-bottom');
+        
+        // Show bottom timer only when scrolling near bottom (optional simple logic)
+        // For now, let's just sync them
+        startTimer(fiveMinutes, display1, null); 
+        
+        // Sync bottom timer manually for simplicity in this snippet
+        setInterval(() => {
+             if(display2) display2.textContent = display1.textContent;
+        }, 1000);
+    };
+</script>
+
+</body>
+</html>
